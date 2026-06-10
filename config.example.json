@@ -1,0 +1,49 @@
+{
+  "source_dir": "./examples/input_videos",
+  "output_dir": "./outputs/demo_run",
+  "style": {
+    "canvas": "1080x1920",
+    "fps": 30,
+    "color": "bt709",
+    "no_black_intro": true,
+    "no_black_outro": true,
+    "cover_on_first_frame": true,
+    "top_safe_area": 120,
+    "caption_position": "bottom_raised",
+    "pip_mode": "content_aware_varied"
+  },
+  "transcribe": {
+    "model": "small",
+    "language": "zh",
+    "device": "cpu",
+    "compute_type": "int8",
+    "local_files_only": true,
+    "beam_size": 5,
+    "best_of": 5,
+    "condition_on_previous_text": true,
+    "context_terms": [
+      "美业",
+      "门店",
+      "客服直播",
+      "直播获客",
+      "老板IP",
+      "成交",
+      "客户沟通",
+      "商业思维",
+      "经营管理"
+    ]
+  },
+  "render": {
+    "command": ["npx", "hyperframes", "render"]
+  },
+  "publish_doc": {
+    "include_title": true,
+    "include_topic": true,
+    "include_copy": true,
+    "include_hashtags": true
+  },
+  "keyword_tags": {
+    "mode": "low_opacity_visible",
+    "note": "关键词必须真实存在于画面，不做完全隐藏堆叠。"
+  }
+}

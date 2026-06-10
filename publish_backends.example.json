@@ -1,0 +1,10 @@
+{
+  "archive_root": "./archives",
+  "backends": {
+    "short-video-publish-pipeline": "./integrations/short-video-publish-pipeline",
+    "douyin-creator-backend": "./integrations/douyin-creator-backend",
+    "kuaishou-cp-backend": "./integrations/kuaishou-cp-backend",
+    "wechat-channels-assistant": "./integrations/wechat-channels-assistant",
+    "xiaohongshu-creator-automation": "./integrations/xiaohongshu-creator-automation"
+  }
+}
